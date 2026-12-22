@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "copypace": {
+      "url": "https://copypace.com/api/mcp"
+    }
+  }
+}

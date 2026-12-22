@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.copypace/copypace",
+  "title": "CopyPace",
+  "description": "Cloud clipboard, AI post cards with QR handoff, live HTML website hosting & UI snips.",
+  "version": "1.0.1",
+  "websiteUrl": "https://copypace.com/docs/mcp-server",
+  "repository": {
+    "url": "https://github.com/copypace/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://copypace.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://copypace.com/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://copypace.com/api/mcp"
+    }
+  ]
+}
